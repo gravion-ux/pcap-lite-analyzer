@@ -1,5 +1,7 @@
 # pcap_lite — Raw Packet Analyzer
 
+**Raw pcap analysis in pure Python — parse Ethernet/IP/TCP/UDP/DNS by hand and detect port scans, DNS tunneling and cleartext credentials.**
+
 Offline, stdlib-only Python tool that parses classic pcap files by hand
 (`struct`, no third-party packet libraries) — Ethernet, IPv4, TCP, UDP and
 DNS — and flags three classic network-attack patterns.
@@ -109,3 +111,11 @@ redaction, and an end-to-end run over the sample.
 - DNS parsing covers the question section (incl. DNS-over-TCP length prefix).
 - Heuristics, not signatures: slow scans and low-and-slow exfiltration under
   the thresholds will not fire — tune the flags for your environment.
+
+## Who is this for
+
+Network security analysts and students who want to understand packets at byte level and triage captures without heavy tooling.
+
+**Keywords:** pcap analyzer, packet analysis, DNS tunneling detection, port scan detection, cleartext credentials, network forensics, Wireshark alternative.
+
+Built by Priyanshu Kumar Thakur — https://gravion-ux.github.io/portfolio/
